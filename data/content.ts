@@ -32,6 +32,7 @@ export const projects: Project[] = [
     ],
     link: "https://intip.in/AcademicDWH"
   },
+
   {
     title: "Budget Buddy – Software Requirements Specification",
     subtitle: "Personal Finance Application | Academic Project",
@@ -83,6 +84,22 @@ export const projects: Project[] = [
     link: "https://intip.in/RouteOptProject"
   },
   {
+    title: "DevOps Pipeline Implementation",
+    subtitle: "Absensi App | Academic Project",
+    keywords: ["CI/CD", "GitHub Actions", "Docker", "Microsoft Azure", "PostgreSQL"],
+    images: ["/img/devops-1.png", "/img/devops-2.png", "/img/devops-3.png"],
+    summary:
+      "Implemented an end-to-end DevOps pipeline for a Laravel-based employee attendance application, integrating automated testing, containerization, and cloud deployment to streamline software delivery.",
+    points: [
+      "Configured Continuous Deployment workflows using GitHub Actions",
+      "Provisioned staging and production environments on Azure App Service",
+      "Integrated Docker Hub with Azure for automated container deployment",
+      "Configured isolated PostgreSQL databases for staging and production",
+      "Resolved deployment issues and improved session persistence across container restarts"
+    ],
+    link: "https://intip.in/DevOps"
+  },
+  {
     title: "Electricity Consumption Forecasting",
     subtitle: "Time Series Analytics | Academic Project",
     keywords: ["Python", "LightGBM", "LSTM", "XGBoost"],
@@ -114,7 +131,7 @@ export const projects: Project[] = [
     title: "StreamIn – Subscription Management System",
     subtitle: "Full-Stack Development | Academic Project",
     keywords: ["Laravel", "Database", "CRUD", "System Design"],
-    images: [],
+    images: ["/img/streamin.png"],
     summary:
       "Developed a full-stack platform for managing streaming subscriptions, integrating service packages, payment workflows, and centralized account management.",
     points: [
@@ -123,20 +140,6 @@ export const projects: Project[] = [
       "Centralized subscription management"
     ],
     link: "https://intip.in/StreamInFullStack"
-  },
-  {
-    title: "Stream.in – UI/UX Design",
-    subtitle: "Streaming Subscription Platform | Academic Project",
-    keywords: ["Figma", "UI/UX", "Prototyping", "Usability Testing"],
-    images: [],
-    summary:
-      "Designed an end-to-end user experience for a streaming subscription platform, from initial wireframes to interactive prototypes and usability evaluation.",
-    points: [
-      "User flows and interface wireframing",
-      "Low- and high-fidelity prototyping",
-      "Usability testing and design evaluation"
-    ],
-    link: "https://intip.in/UIUXDesignStreamIn"
   },
   {
     title: "Champify – E-Learning & Achievement Platform",
@@ -174,4 +177,28 @@ export const stack: [string, string[]][] = [
   ["Data warehouse", ["Star schema", "ETL", "Source-to-target mapping"]],
   ["Cloud & infrastructure", ["Google Cloud Platform", "Oracle Cloud Infrastructure", "Alibaba Cloud", "Kubernetes", "kubectl", "Git", "GitLab CI/CD"]],
   ["Business & enterprise", ["Business process analysis", "IT Balanced Scorecard", "SRS", "SAP S/4HANA", "IT Risk Management"]],
+];
+
+export type Design = { title: string; note: string; images: string[]; link: string };
+
+export const designs: Design[] = [
+  { title: "Stream.in", note: "Streaming subscription platform, from wireframes to interactive prototype.", images: ["/img/streamln-1.png", "/img/streamln-2.png", "/img/streamln-3.png"], link: "https://intip.in/UIUXDesignStreamIn" },
+  {
+    title: "Aksara",
+    note: "An interactive literacy learning app combining gamification and AI-powered personalization to make reading and writing more accessible.",
+    images: ["/img/aksara-1.png", "/img/aksara-2.png", "/img/aksara-3.png"],
+    link: "https://intip.in/Aksara"
+  },
+  {
+    title: "TreeLand",
+    note: "A smart agriculture platform integrating IoT, data analytics, and educational resources to support sustainable farming.",
+    images: ["/img/treeland-1.png", "/img/treeland-2.png", "/img/treeland-3.png"],
+    link: "https://intip.in/TreeLand"
+  },
+  {
+    title: "Cosmo",
+    note: "An e-learning platform empowering students to discover competitions, find teammates, connect with mentors, and develop their skills.",
+    images: ["/img/cosmo-1.png", "/img/cosmo-2.png", "/img/cosmo-3.png"],
+    link: "https://intip.in/CosmoUIUX"
+  },
 ];

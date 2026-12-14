@@ -4,35 +4,30 @@ import Photo from "@/components/Photo";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import CvButton from "@/components/CvButton";
-import { stack } from "@/data/content";
+import { stack, designs } from "@/data/content";
+import PhoneScreen from "@/components/PhoneScreen";
 
 export default function Page() {
   return (
     <main>
       <Hero />
+
       <section id="about">
         <div className="wrap about">
           <Reveal className="photo glass"><Photo /></Reveal>
           <Reveal>
             <h2>About Me</h2>
-            <p
-              style={{
-                color: "var(--cream)",
-                fontSize: "1.15rem"
-              }}
-            >
+            <p style={{ color: "var(--cream)", fontSize: "1.15rem" }}>
               Hi! I'm an Information Systems student at Institut Teknologi
               Sepuluh Nopember (ITS), currently figuring out the world of
               enterprise architecture, business analysis, and data analytics.
             </p>
-
             <p>
               I've had the chance to work on different things through
               internships and college projects, from mapping enterprise
               applications and working with cloud infrastructure to
               building dashboards and making sense of data.
             </p>
-
             <p>
               What I find interesting is seeing how everything connects:
               the people, the processes, the systems, and the data.
@@ -40,7 +35,6 @@ export default function Page() {
               working with teams, organizing events, and occasionally
               juggling way too many things at once.
             </p>
-
             <div className="fact"><strong>3.76</strong><span>GPA / 4.00 · Information Systems, ITS</span></div>
             <div className="fact"><strong>2025</strong><span>Bakti BCA Scholarship Awardee</span></div>
             <div className="fact"><strong>1st</strong><span>UI/UX Rafatech Competition, UIN Raden Fatah Palembang 2024</span></div>
@@ -63,6 +57,30 @@ export default function Page() {
         <div className="wrap">
           <Reveal><h2>Project</h2><p>A collection of my academic and internship projects. Click on a project to see more details.</p></Reveal>
           <Projects />
+        </div>
+      </section>
+
+      <section id="design">
+        <div className="wrap">
+          <Reveal><h2>UI/UX Design</h2><p>Selected mobile interface work in Figma. Click to open the full prototype.</p></Reveal>
+          <div className="dgrid">
+            {designs.map((d) => (
+              <Reveal key={d.title}>
+                <a className="dcard" href={d.link} target="_blank" rel="noopener noreferrer">
+                  <div className="phone glass">
+                    <div className="screen">
+                      <PhoneScreen images={d.images} title={d.title} />
+                    </div>
+                  </div>
+                  <div className="dcap">
+                    <h3>{d.title}</h3>
+                    <p>{d.note}</p>
+                    <span>Open in Figma ↗</span>
+                  </div>
+                </a>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 
